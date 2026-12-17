@@ -455,7 +455,7 @@ Some directories are reserved for project artifacts and may be empty in the curr
 ### 7.1 Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/Krishna-007-ninja/DA-BPSNet.git
 cd DA-BPSNet
 ```
 
