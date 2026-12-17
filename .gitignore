@@ -46,3 +46,7 @@ tensorboard/
 # Temporary files
 *.tmp
 *.bak
+
+# Local inspection and smoke-test outputs
+outputs/predictions/
+outputs/smoke_test_logs/
